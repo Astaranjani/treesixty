@@ -1,0 +1,923 @@
+[gd_scene load_steps=205 format=3 uid="uid://cond0j55syucq"]
+
+[ext_resource type="Script" uid="uid://dyxl3ueog8t14" path="res://character_body_2d.gd" id="1_67vu1"]
+[ext_resource type="Texture2D" uid="uid://w1osegmmx61a" path="res://Sprites/Daying/0_Forest_Ranger_Dying_000.png" id="1_ql83w"]
+[ext_resource type="Texture2D" uid="uid://b3mrb3eaah3ur" path="res://Sprites/Daying/0_Forest_Ranger_Dying_001.png" id="2_67vu1"]
+[ext_resource type="Texture2D" uid="uid://0nn04enbtic0" path="res://Sprites/Daying/0_Forest_Ranger_Dying_002.png" id="3_ovy7a"]
+[ext_resource type="Texture2D" uid="uid://dspl07v4mhd8x" path="res://Sprites/Daying/0_Forest_Ranger_Dying_003.png" id="4_2u61r"]
+[ext_resource type="Texture2D" uid="uid://demxkbg140nmh" path="res://Sprites/Daying/0_Forest_Ranger_Dying_004.png" id="5_0vqpc"]
+[ext_resource type="Texture2D" uid="uid://dlpjnkexus7f1" path="res://Sprites/Daying/0_Forest_Ranger_Dying_005.png" id="6_7cygv"]
+[ext_resource type="Texture2D" uid="uid://ba56gs00vwidt" path="res://Sprites/Daying/0_Forest_Ranger_Dying_006.png" id="7_nrb0w"]
+[ext_resource type="Texture2D" uid="uid://bllc4n31trbdp" path="res://Sprites/Daying/0_Forest_Ranger_Dying_007.png" id="8_b38ya"]
+[ext_resource type="Texture2D" uid="uid://q6ui3786ohua" path="res://Sprites/Daying/0_Forest_Ranger_Dying_008.png" id="9_u0126"]
+[ext_resource type="Texture2D" uid="uid://ddi4qfcsym84o" path="res://Sprites/Daying/0_Forest_Ranger_Dying_009.png" id="10_ka783"]
+[ext_resource type="Texture2D" uid="uid://c3mmyrqdmk71l" path="res://Sprites/Daying/0_Forest_Ranger_Dying_010.png" id="11_6p8qx"]
+[ext_resource type="Texture2D" uid="uid://cv3fw6uwwr8ad" path="res://Sprites/Daying/0_Forest_Ranger_Dying_011.png" id="12_vy068"]
+[ext_resource type="Texture2D" uid="uid://byd5hr6brmjhi" path="res://Sprites/Daying/0_Forest_Ranger_Dying_012.png" id="13_ev3se"]
+[ext_resource type="Texture2D" uid="uid://b3bswb02k81s7" path="res://Sprites/Daying/0_Forest_Ranger_Dying_013.png" id="14_fngbv"]
+[ext_resource type="Texture2D" uid="uid://d2osaomtojjrr" path="res://Sprites/Daying/0_Forest_Ranger_Dying_014.png" id="15_83ob2"]
+[ext_resource type="Texture2D" uid="uid://bsxfm0oomw4lo" path="res://Sprites/Falling Down/0_Forest_Ranger_Falling Down_000.png" id="16_3bbqr"]
+[ext_resource type="Texture2D" uid="uid://bw078glhfwkm6" path="res://Sprites/Falling Down/0_Forest_Ranger_Falling Down_001.png" id="17_0bosd"]
+[ext_resource type="Texture2D" uid="uid://cka40okq6v8kh" path="res://Sprites/Falling Down/0_Forest_Ranger_Falling Down_002.png" id="18_3fr37"]
+[ext_resource type="Texture2D" uid="uid://bqjoshuye24os" path="res://Sprites/Falling Down/0_Forest_Ranger_Falling Down_003.png" id="19_juout"]
+[ext_resource type="Texture2D" uid="uid://ds3xlpji4pt1o" path="res://Sprites/Falling Down/0_Forest_Ranger_Falling Down_004.png" id="20_5jsq2"]
+[ext_resource type="Texture2D" uid="uid://14bx1y4yghmx" path="res://Sprites/Falling Down/0_Forest_Ranger_Falling Down_005.png" id="21_eh1ro"]
+[ext_resource type="Texture2D" uid="uid://cq13eyqhk3v4o" path="res://Sprites/Hurt/0_Forest_Ranger_Hurt_000.png" id="22_7j8xy"]
+[ext_resource type="Texture2D" uid="uid://dp8bel3s62x4y" path="res://Sprites/Hurt/0_Forest_Ranger_Hurt_001.png" id="23_01350"]
+[ext_resource type="Texture2D" uid="uid://cx8d3jcure2tq" path="res://Sprites/Hurt/0_Forest_Ranger_Hurt_002.png" id="24_co1of"]
+[ext_resource type="Texture2D" uid="uid://cvry5x75e0wnj" path="res://Sprites/Hurt/0_Forest_Ranger_Hurt_003.png" id="25_8xach"]
+[ext_resource type="Texture2D" uid="uid://vwobrvrccsuy" path="res://Sprites/Hurt/0_Forest_Ranger_Hurt_004.png" id="26_02p0u"]
+[ext_resource type="Texture2D" uid="uid://cu76vlq4cpwm" path="res://Sprites/Hurt/0_Forest_Ranger_Hurt_005.png" id="27_4gjxf"]
+[ext_resource type="Texture2D" uid="uid://cet3nmmuyu8b7" path="res://Sprites/Hurt/0_Forest_Ranger_Hurt_006.png" id="28_gemkr"]
+[ext_resource type="Texture2D" uid="uid://bcxg227tui77e" path="res://Sprites/Hurt/0_Forest_Ranger_Hurt_007.png" id="29_aaqsl"]
+[ext_resource type="Texture2D" uid="uid://cyo458rnvi5re" path="res://Sprites/Hurt/0_Forest_Ranger_Hurt_008.png" id="30_w012x"]
+[ext_resource type="Texture2D" uid="uid://cyv6xjoenqs4f" path="res://Sprites/Hurt/0_Forest_Ranger_Hurt_009.png" id="31_51l0m"]
+[ext_resource type="Texture2D" uid="uid://cxdraq40g8vtt" path="res://Sprites/Hurt/0_Forest_Ranger_Hurt_010.png" id="32_sto13"]
+[ext_resource type="Texture2D" uid="uid://tjthsckpogtc" path="res://Sprites/Hurt/0_Forest_Ranger_Hurt_011.png" id="33_70et8"]
+[ext_resource type="Texture2D" uid="uid://dcsegp17wmy28" path="res://Sprites/Idle/0_Forest_Ranger_Idle_000.png" id="34_2iadu"]
+[ext_resource type="Texture2D" uid="uid://t75n5x322odn" path="res://Sprites/Idle/0_Forest_Ranger_Idle_001.png" id="35_gtb1m"]
+[ext_resource type="Texture2D" uid="uid://ck5ulpp37r0fa" path="res://Sprites/Idle/0_Forest_Ranger_Idle_002.png" id="36_mx2g0"]
+[ext_resource type="Texture2D" uid="uid://de7ap1stll6rx" path="res://Sprites/Idle/0_Forest_Ranger_Idle_003.png" id="37_ig62y"]
+[ext_resource type="Texture2D" uid="uid://dunydt7djtdlh" path="res://Sprites/Idle/0_Forest_Ranger_Idle_004.png" id="38_2pu27"]
+[ext_resource type="Texture2D" uid="uid://b6td43r6kcxjb" path="res://Sprites/Idle/0_Forest_Ranger_Idle_005.png" id="39_qcats"]
+[ext_resource type="Texture2D" uid="uid://bixw5v17v78f4" path="res://Sprites/Idle/0_Forest_Ranger_Idle_006.png" id="40_ii4qa"]
+[ext_resource type="Texture2D" uid="uid://bb1nmk36ucj0k" path="res://Sprites/Idle/0_Forest_Ranger_Idle_007.png" id="41_rp5yt"]
+[ext_resource type="Texture2D" uid="uid://c2krjo4tgmi46" path="res://Sprites/Idle/0_Forest_Ranger_Idle_008.png" id="42_wdifv"]
+[ext_resource type="Texture2D" uid="uid://wp4muq82ddwi" path="res://Sprites/Idle/0_Forest_Ranger_Idle_009.png" id="43_hf5kc"]
+[ext_resource type="Texture2D" uid="uid://bmt6v1wsgthn4" path="res://Sprites/Idle/0_Forest_Ranger_Idle_010.png" id="44_g4a8r"]
+[ext_resource type="Texture2D" uid="uid://bot03h852qji7" path="res://Sprites/Idle/0_Forest_Ranger_Idle_011.png" id="45_mbaux"]
+[ext_resource type="Texture2D" uid="uid://dnfyqbxrhlrc8" path="res://Sprites/Idle/0_Forest_Ranger_Idle_012.png" id="46_yawue"]
+[ext_resource type="Texture2D" uid="uid://cnubk0rk28aoi" path="res://Sprites/Idle/0_Forest_Ranger_Idle_013.png" id="47_ah32b"]
+[ext_resource type="Texture2D" uid="uid://dk5f3po0ruy4a" path="res://Sprites/Idle/0_Forest_Ranger_Idle_014.png" id="48_em1sd"]
+[ext_resource type="Texture2D" uid="uid://b1bfj40vfoy76" path="res://Sprites/Idle/0_Forest_Ranger_Idle_015.png" id="49_gacsl"]
+[ext_resource type="Texture2D" uid="uid://pu1slnsblvaf" path="res://Sprites/Idle/0_Forest_Ranger_Idle_016.png" id="50_umfas"]
+[ext_resource type="Texture2D" uid="uid://bkdjk0sx0niys" path="res://Sprites/Idle/0_Forest_Ranger_Idle_017.png" id="51_uhbac"]
+[ext_resource type="Texture2D" uid="uid://bv7dtiomg6kc5" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_000.png" id="52_3tkoq"]
+[ext_resource type="Texture2D" uid="uid://bmou1fi4ksmro" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_001.png" id="53_u2o1e"]
+[ext_resource type="Texture2D" uid="uid://lgflsexkjaji" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_002.png" id="54_jgo6u"]
+[ext_resource type="Texture2D" uid="uid://wttig03gtql3" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_003.png" id="55_ouick"]
+[ext_resource type="Texture2D" uid="uid://1heg6rfbm3o0" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_004.png" id="56_77slx"]
+[ext_resource type="Texture2D" uid="uid://dd5nr6ll5wl7i" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_005.png" id="57_bh4h2"]
+[ext_resource type="Texture2D" uid="uid://dpb2m4d3xmfku" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_006.png" id="58_7s3aq"]
+[ext_resource type="Texture2D" uid="uid://clfy0d42cjwxs" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_007.png" id="59_cob21"]
+[ext_resource type="Texture2D" uid="uid://dvol3c5bo5s8h" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_008.png" id="60_6ju5e"]
+[ext_resource type="Texture2D" uid="uid://bjbr2oj1o5ohx" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_009.png" id="61_es4fk"]
+[ext_resource type="Texture2D" uid="uid://rimimupjsi6x" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_010.png" id="62_771x6"]
+[ext_resource type="Texture2D" uid="uid://vpvmtqtlwo62" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_011.png" id="63_021nx"]
+[ext_resource type="Texture2D" uid="uid://cl6bp1jh4ns0q" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_012.png" id="64_ljtdq"]
+[ext_resource type="Texture2D" uid="uid://ccbntko7oxi05" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_013.png" id="65_8k7yd"]
+[ext_resource type="Texture2D" uid="uid://r1akabac1f73" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_014.png" id="66_p5pc1"]
+[ext_resource type="Texture2D" uid="uid://hh1j0esns6ls" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_015.png" id="67_tfk0h"]
+[ext_resource type="Texture2D" uid="uid://bk54dcdl3lrdl" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_016.png" id="68_c1vm7"]
+[ext_resource type="Texture2D" uid="uid://bbhut3vl54t3h" path="res://Sprites/Idle Blinking/0_Forest_Ranger_Idle Blinking_017.png" id="69_127mt"]
+[ext_resource type="Texture2D" uid="uid://b5sql2x0xkkmb" path="res://Sprites/Jump Loop/0_Forest_Ranger_Jump Loop_000.png" id="70_llror"]
+[ext_resource type="Texture2D" uid="uid://uosdn7b0xhlw" path="res://Sprites/Jump Loop/0_Forest_Ranger_Jump Loop_001.png" id="71_annp1"]
+[ext_resource type="Texture2D" uid="uid://bp8xw6xusvjk1" path="res://Sprites/Jump Loop/0_Forest_Ranger_Jump Loop_002.png" id="72_dfds5"]
+[ext_resource type="Texture2D" uid="uid://ffil6p4uif8a" path="res://Sprites/Jump Loop/0_Forest_Ranger_Jump Loop_003.png" id="73_hlx66"]
+[ext_resource type="Texture2D" uid="uid://ippwbkqdior4" path="res://Sprites/Jump Loop/0_Forest_Ranger_Jump Loop_004.png" id="74_hlvbb"]
+[ext_resource type="Texture2D" uid="uid://dt4y1jefcfb5r" path="res://Sprites/Jump Loop/0_Forest_Ranger_Jump Loop_005.png" id="75_v03c6"]
+[ext_resource type="Texture2D" uid="uid://djpwxwhdprlsh" path="res://Sprites/Jump Start/0_Forest_Ranger_Jump Start_000.png" id="76_86tey"]
+[ext_resource type="Texture2D" uid="uid://rtwe32j7njq2" path="res://Sprites/Jump Start/0_Forest_Ranger_Jump Start_001.png" id="77_nyyxs"]
+[ext_resource type="Texture2D" uid="uid://ciuadpwmbqgyu" path="res://Sprites/Jump Start/0_Forest_Ranger_Jump Start_002.png" id="78_u8wgo"]
+[ext_resource type="Texture2D" uid="uid://c2y1a775mgsxt" path="res://Sprites/Jump Start/0_Forest_Ranger_Jump Start_003.png" id="79_eafj2"]
+[ext_resource type="Texture2D" uid="uid://cxt6aytcs14v5" path="res://Sprites/Jump Start/0_Forest_Ranger_Jump Start_004.png" id="80_mhd8t"]
+[ext_resource type="Texture2D" uid="uid://bbtacjg65lyoa" path="res://Sprites/Jump Start/0_Forest_Ranger_Jump Start_005.png" id="81_k35bf"]
+[ext_resource type="Texture2D" uid="uid://c8hn5bypua1w1" path="res://Sprites/Kicking/0_Forest_Ranger_Kicking_000.png" id="82_buhct"]
+[ext_resource type="Texture2D" uid="uid://x2sscmg8abkc" path="res://Sprites/Kicking/0_Forest_Ranger_Kicking_001.png" id="83_r0x6r"]
+[ext_resource type="Texture2D" uid="uid://cjklf6rli5le" path="res://Sprites/Kicking/0_Forest_Ranger_Kicking_002.png" id="84_coeu0"]
+[ext_resource type="Texture2D" uid="uid://c2iqy737i44kb" path="res://Sprites/Kicking/0_Forest_Ranger_Kicking_003.png" id="85_n5vk6"]
+[ext_resource type="Texture2D" uid="uid://cjf60h1mb8e04" path="res://Sprites/Kicking/0_Forest_Ranger_Kicking_004.png" id="86_pi7v6"]
+[ext_resource type="Texture2D" uid="uid://c67seg6j0qgx4" path="res://Sprites/Kicking/0_Forest_Ranger_Kicking_005.png" id="87_uviwh"]
+[ext_resource type="Texture2D" uid="uid://rmtci2lce0kp" path="res://Sprites/Kicking/0_Forest_Ranger_Kicking_006.png" id="88_qcrl8"]
+[ext_resource type="Texture2D" uid="uid://bn2qnasg7mekq" path="res://Sprites/Kicking/0_Forest_Ranger_Kicking_007.png" id="89_ccy2s"]
+[ext_resource type="Texture2D" uid="uid://bl61n758sx1t4" path="res://Sprites/Kicking/0_Forest_Ranger_Kicking_008.png" id="90_ct0ep"]
+[ext_resource type="Texture2D" uid="uid://b8ybuvvmiwl1f" path="res://Sprites/Kicking/0_Forest_Ranger_Kicking_009.png" id="91_070ol"]
+[ext_resource type="Texture2D" uid="uid://dknjnqukjcgwb" path="res://Sprites/Kicking/0_Forest_Ranger_Kicking_010.png" id="92_kxcpq"]
+[ext_resource type="Texture2D" uid="uid://bsyb18ha6hsn" path="res://Sprites/Kicking/0_Forest_Ranger_Kicking_011.png" id="93_tnk32"]
+[ext_resource type="Texture2D" uid="uid://dgjoylya8klks" path="res://Sprites/Run Shooting/0_Forest_Ranger_Run Shooting_000.png" id="94_tlu88"]
+[ext_resource type="Texture2D" uid="uid://brr1egt5dsoyi" path="res://Sprites/Run Shooting/0_Forest_Ranger_Run Shooting_001.png" id="95_py58m"]
+[ext_resource type="Texture2D" uid="uid://ctxsc6uls56dl" path="res://Sprites/Run Shooting/0_Forest_Ranger_Run Shooting_002.png" id="96_e61hk"]
+[ext_resource type="Texture2D" uid="uid://p4khc6hhi6l7" path="res://Sprites/Run Shooting/0_Forest_Ranger_Run Shooting_003.png" id="97_gci1u"]
+[ext_resource type="Texture2D" uid="uid://dnqv1re4vij2p" path="res://Sprites/Run Shooting/0_Forest_Ranger_Run Shooting_004.png" id="98_q1kfb"]
+[ext_resource type="Texture2D" uid="uid://p2y1yw0tbjoc" path="res://Sprites/Run Shooting/0_Forest_Ranger_Run Shooting_005.png" id="99_1ittt"]
+[ext_resource type="Texture2D" uid="uid://dp7cp5gmhurrd" path="res://Sprites/Run Shooting/0_Forest_Ranger_Run Shooting_006.png" id="100_xl8ig"]
+[ext_resource type="Texture2D" uid="uid://cb7tmua1kwqdy" path="res://Sprites/Run Shooting/0_Forest_Ranger_Run Shooting_007.png" id="101_fjuw6"]
+[ext_resource type="Texture2D" uid="uid://w0hx0jfitgug" path="res://Sprites/Run Shooting/0_Forest_Ranger_Run Shooting_008.png" id="102_yiii2"]
+[ext_resource type="Texture2D" uid="uid://n8mlgr4s26pl" path="res://Sprites/Run Shooting/0_Forest_Ranger_Run Shooting_009.png" id="103_i6geh"]
+[ext_resource type="Texture2D" uid="uid://8qjdmia0wpgf" path="res://Sprites/Run Shooting/0_Forest_Ranger_Run Shooting_010.png" id="104_dxer5"]
+[ext_resource type="Texture2D" uid="uid://t5uka4yoma41" path="res://Sprites/Run Shooting/0_Forest_Ranger_Run Shooting_011.png" id="105_6ie07"]
+[ext_resource type="Texture2D" uid="uid://4n3378fvoaqi" path="res://Sprites/Run Throwing/0_Forest_Ranger_Run Throwing_000.png" id="106_pugim"]
+[ext_resource type="Texture2D" uid="uid://cl134xxr1vech" path="res://Sprites/Run Throwing/0_Forest_Ranger_Run Throwing_001.png" id="107_pm4gx"]
+[ext_resource type="Texture2D" uid="uid://co6un8evafstf" path="res://Sprites/Run Throwing/0_Forest_Ranger_Run Throwing_002.png" id="108_8ej26"]
+[ext_resource type="Texture2D" uid="uid://dxwnssut7713i" path="res://Sprites/Run Throwing/0_Forest_Ranger_Run Throwing_003.png" id="109_h7xyr"]
+[ext_resource type="Texture2D" uid="uid://cegp2t41mohhv" path="res://Sprites/Run Throwing/0_Forest_Ranger_Run Throwing_004.png" id="110_8f57g"]
+[ext_resource type="Texture2D" uid="uid://dsx6haix0dmnn" path="res://Sprites/Run Throwing/0_Forest_Ranger_Run Throwing_005.png" id="111_7620e"]
+[ext_resource type="Texture2D" uid="uid://dppjvrg6femg3" path="res://Sprites/Run Throwing/0_Forest_Ranger_Run Throwing_006.png" id="112_wa725"]
+[ext_resource type="Texture2D" uid="uid://cp102hdu87kji" path="res://Sprites/Run Throwing/0_Forest_Ranger_Run Throwing_007.png" id="113_w365x"]
+[ext_resource type="Texture2D" uid="uid://cvnmblm6mlu84" path="res://Sprites/Run Throwing/0_Forest_Ranger_Run Throwing_008.png" id="114_toe0w"]
+[ext_resource type="Texture2D" uid="uid://dftwnwp7v4r1m" path="res://Sprites/Run Throwing/0_Forest_Ranger_Run Throwing_009.png" id="115_pgtsl"]
+[ext_resource type="Texture2D" uid="uid://dvjm14sblj8wo" path="res://Sprites/Run Throwing/0_Forest_Ranger_Run Throwing_010.png" id="116_txxaw"]
+[ext_resource type="Texture2D" uid="uid://dqlvj2lv8poyq" path="res://Sprites/Run Throwing/0_Forest_Ranger_Run Throwing_011.png" id="117_djkus"]
+[ext_resource type="Texture2D" uid="uid://b6lhh2ewg3wm3" path="res://Sprites/Running/0_Forest_Ranger_Running_000.png" id="118_7hnsb"]
+[ext_resource type="Texture2D" uid="uid://oiitb2jsweu2" path="res://Sprites/Running/0_Forest_Ranger_Running_001.png" id="119_wutin"]
+[ext_resource type="Texture2D" uid="uid://bgc1b2ew1rqkc" path="res://Sprites/Running/0_Forest_Ranger_Running_002.png" id="120_nggbq"]
+[ext_resource type="Texture2D" uid="uid://boh6ja2qdhncw" path="res://Sprites/Running/0_Forest_Ranger_Running_003.png" id="121_wswd7"]
+[ext_resource type="Texture2D" uid="uid://bnif4n7f18bvl" path="res://Sprites/Running/0_Forest_Ranger_Running_004.png" id="122_khhdq"]
+[ext_resource type="Texture2D" uid="uid://do4b7xwomiaxg" path="res://Sprites/Running/0_Forest_Ranger_Running_005.png" id="123_1tp0f"]
+[ext_resource type="Texture2D" uid="uid://c404xxuis7tlt" path="res://Sprites/Running/0_Forest_Ranger_Running_006.png" id="124_6adyj"]
+[ext_resource type="Texture2D" uid="uid://q0cj5aipht6i" path="res://Sprites/Running/0_Forest_Ranger_Running_007.png" id="125_ul7rf"]
+[ext_resource type="Texture2D" uid="uid://d16rgt7i5l6e2" path="res://Sprites/Running/0_Forest_Ranger_Running_008.png" id="126_kbsap"]
+[ext_resource type="Texture2D" uid="uid://n2s8hanlj0qm" path="res://Sprites/Running/0_Forest_Ranger_Running_009.png" id="127_v3xwt"]
+[ext_resource type="Texture2D" uid="uid://cmkab42yv000" path="res://Sprites/Running/0_Forest_Ranger_Running_010.png" id="128_gowfk"]
+[ext_resource type="Texture2D" uid="uid://c24ll2cata3di" path="res://Sprites/Running/0_Forest_Ranger_Running_011.png" id="129_btidk"]
+[ext_resource type="Texture2D" uid="uid://utkqrly6otu0" path="res://Sprites/Shooting/0_Forest_Ranger_Shooting_000.png" id="130_ttum8"]
+[ext_resource type="Texture2D" uid="uid://dfpl5nk4q110k" path="res://Sprites/Shooting/0_Forest_Ranger_Shooting_001.png" id="131_p5338"]
+[ext_resource type="Texture2D" uid="uid://vho24u46fay4" path="res://Sprites/Shooting/0_Forest_Ranger_Shooting_002.png" id="132_8t84i"]
+[ext_resource type="Texture2D" uid="uid://c8h0pu0lqjt84" path="res://Sprites/Shooting/0_Forest_Ranger_Shooting_003.png" id="133_yfa6w"]
+[ext_resource type="Texture2D" uid="uid://cam1276pf5vca" path="res://Sprites/Shooting/0_Forest_Ranger_Shooting_004.png" id="134_60rmq"]
+[ext_resource type="Texture2D" uid="uid://bcj7gjfd8kulo" path="res://Sprites/Shooting/0_Forest_Ranger_Shooting_005.png" id="135_uw4oo"]
+[ext_resource type="Texture2D" uid="uid://bnbj008a27g3t" path="res://Sprites/Shooting/0_Forest_Ranger_Shooting_006.png" id="136_53h0i"]
+[ext_resource type="Texture2D" uid="uid://bjymukydpuwj2" path="res://Sprites/Shooting/0_Forest_Ranger_Shooting_007.png" id="137_dl1ag"]
+[ext_resource type="Texture2D" uid="uid://dug1tt72lhksi" path="res://Sprites/Shooting/0_Forest_Ranger_Shooting_008.png" id="138_idqpn"]
+[ext_resource type="Texture2D" uid="uid://dmrwmrwogbwjv" path="res://Sprites/Shooting in The Air/0_Forest_Ranger_Shooting in The Air_000.png" id="139_6ln53"]
+[ext_resource type="Texture2D" uid="uid://c6vxlhegu52sf" path="res://Sprites/Shooting in The Air/0_Forest_Ranger_Shooting in The Air_001.png" id="140_h0so3"]
+[ext_resource type="Texture2D" uid="uid://dib8c181kk4ww" path="res://Sprites/Shooting in The Air/0_Forest_Ranger_Shooting in The Air_002.png" id="141_t31q2"]
+[ext_resource type="Texture2D" uid="uid://c5cwivw5422bb" path="res://Sprites/Shooting in The Air/0_Forest_Ranger_Shooting in The Air_003.png" id="142_2aqo1"]
+[ext_resource type="Texture2D" uid="uid://cw4bnty07ectt" path="res://Sprites/Shooting in The Air/0_Forest_Ranger_Shooting in The Air_004.png" id="143_gs621"]
+[ext_resource type="Texture2D" uid="uid://buboxc0po3wmd" path="res://Sprites/Shooting in The Air/0_Forest_Ranger_Shooting in The Air_005.png" id="144_yckdb"]
+[ext_resource type="Texture2D" uid="uid://c6pk8rbyrdj4p" path="res://Sprites/Shooting in The Air/0_Forest_Ranger_Shooting in The Air_006.png" id="145_n1cmf"]
+[ext_resource type="Texture2D" uid="uid://dbtbrvdltd4xl" path="res://Sprites/Shooting in The Air/0_Forest_Ranger_Shooting in The Air_007.png" id="146_6vwri"]
+[ext_resource type="Texture2D" uid="uid://dqu1uaiowg7cr" path="res://Sprites/Shooting in The Air/0_Forest_Ranger_Shooting in The Air_008.png" id="147_f4tuw"]
+[ext_resource type="Texture2D" uid="uid://cbj42nxa5cr4o" path="res://Sprites/Sliding/0_Forest_Ranger_Sliding_000.png" id="148_kqw8y"]
+[ext_resource type="Texture2D" uid="uid://cv0x3d6f3nka0" path="res://Sprites/Sliding/0_Forest_Ranger_Sliding_001.png" id="149_iby85"]
+[ext_resource type="Texture2D" uid="uid://dxon3wkljf553" path="res://Sprites/Sliding/0_Forest_Ranger_Sliding_002.png" id="150_x308y"]
+[ext_resource type="Texture2D" uid="uid://drf1kw140dcv2" path="res://Sprites/Sliding/0_Forest_Ranger_Sliding_003.png" id="151_8w7y4"]
+[ext_resource type="Texture2D" uid="uid://b51eiome8bh06" path="res://Sprites/Sliding/0_Forest_Ranger_Sliding_004.png" id="152_hxat7"]
+[ext_resource type="Texture2D" uid="uid://dqobbjr8c0u2m" path="res://Sprites/Sliding/0_Forest_Ranger_Sliding_005.png" id="153_4ju6n"]
+[ext_resource type="Texture2D" uid="uid://bv6ri81xq8pyw" path="res://Sprites/Throwing/0_Forest_Ranger_Throwing_000.png" id="154_ovovy"]
+[ext_resource type="Texture2D" uid="uid://cmsjpvpiqqj7c" path="res://Sprites/Throwing/0_Forest_Ranger_Throwing_001.png" id="155_gkvp4"]
+[ext_resource type="Texture2D" uid="uid://cpxg75skxooes" path="res://Sprites/Throwing/0_Forest_Ranger_Throwing_002.png" id="156_76sso"]
+[ext_resource type="Texture2D" uid="uid://bjuploxd1kmgf" path="res://Sprites/Throwing/0_Forest_Ranger_Throwing_003.png" id="157_haccd"]
+[ext_resource type="Texture2D" uid="uid://br7xfihlq7tae" path="res://Sprites/Throwing/0_Forest_Ranger_Throwing_004.png" id="158_nu2a8"]
+[ext_resource type="Texture2D" uid="uid://c2md2pec80rjd" path="res://Sprites/Throwing/0_Forest_Ranger_Throwing_005.png" id="159_wjou5"]
+[ext_resource type="Texture2D" uid="uid://t62alwx0d8tv" path="res://Sprites/Throwing/0_Forest_Ranger_Throwing_006.png" id="160_fvodn"]
+[ext_resource type="Texture2D" uid="uid://b5yhrpop5m3mg" path="res://Sprites/Throwing/0_Forest_Ranger_Throwing_007.png" id="161_mme1t"]
+[ext_resource type="Texture2D" uid="uid://bgqfc8j1yv3fk" path="res://Sprites/Throwing/0_Forest_Ranger_Throwing_008.png" id="162_17e4k"]
+[ext_resource type="Texture2D" uid="uid://0jjxpn8wfc2k" path="res://Sprites/Throwing/0_Forest_Ranger_Throwing_009.png" id="163_irc8i"]
+[ext_resource type="Texture2D" uid="uid://b5frwmv4f38l8" path="res://Sprites/Throwing/0_Forest_Ranger_Throwing_010.png" id="164_2y1bo"]
+[ext_resource type="Texture2D" uid="uid://cuwpyffjv7ogq" path="res://Sprites/Throwing/0_Forest_Ranger_Throwing_011.png" id="165_jse4l"]
+[ext_resource type="Texture2D" uid="uid://yf1wf2jqi4mh" path="res://Sprites/Throwing in The Air/0_Forest_Ranger_Throwing in The Air_000.png" id="166_xd33d"]
+[ext_resource type="Texture2D" uid="uid://2ejoewmefhkp" path="res://Sprites/Throwing in The Air/0_Forest_Ranger_Throwing in The Air_001.png" id="167_u6n6w"]
+[ext_resource type="Texture2D" uid="uid://cjbsdink25hqn" path="res://Sprites/Throwing in The Air/0_Forest_Ranger_Throwing in The Air_002.png" id="168_ojbfu"]
+[ext_resource type="Texture2D" uid="uid://bnb5q7bx2848l" path="res://Sprites/Throwing in The Air/0_Forest_Ranger_Throwing in The Air_003.png" id="169_mngn4"]
+[ext_resource type="Texture2D" uid="uid://b8f57ok28cq7q" path="res://Sprites/Throwing in The Air/0_Forest_Ranger_Throwing in The Air_004.png" id="170_dgvhy"]
+[ext_resource type="Texture2D" uid="uid://dg33clmbg850c" path="res://Sprites/Throwing in The Air/0_Forest_Ranger_Throwing in The Air_005.png" id="171_lmuju"]
+[ext_resource type="Texture2D" uid="uid://drs2h6m5sshba" path="res://Sprites/Throwing in The Air/0_Forest_Ranger_Throwing in The Air_006.png" id="172_q4iis"]
+[ext_resource type="Texture2D" uid="uid://cmvhpp1oi3rj2" path="res://Sprites/Throwing in The Air/0_Forest_Ranger_Throwing in The Air_007.png" id="173_lhlv7"]
+[ext_resource type="Texture2D" uid="uid://dte37gneuqn0e" path="res://Sprites/Throwing in The Air/0_Forest_Ranger_Throwing in The Air_008.png" id="174_go5ee"]
+[ext_resource type="Texture2D" uid="uid://btl2nnl7xtkk7" path="res://Sprites/Throwing in The Air/0_Forest_Ranger_Throwing in The Air_009.png" id="175_ho7rt"]
+[ext_resource type="Texture2D" uid="uid://bb8tyojru36oc" path="res://Sprites/Throwing in The Air/0_Forest_Ranger_Throwing in The Air_010.png" id="176_tv6g7"]
+[ext_resource type="Texture2D" uid="uid://cl35uowdh4kd1" path="res://Sprites/Throwing in The Air/0_Forest_Ranger_Throwing in The Air_011.png" id="177_bbpon"]
+[ext_resource type="Texture2D" uid="uid://t54gh5jjq2oo" path="res://Sprites/Walking/0_Forest_Ranger_Walking_000.png" id="178_d1e6b"]
+[ext_resource type="Texture2D" uid="uid://b47rugh13f577" path="res://Sprites/Walking/0_Forest_Ranger_Walking_001.png" id="179_jukeq"]
+[ext_resource type="Texture2D" uid="uid://crm7w0ld081ax" path="res://Sprites/Walking/0_Forest_Ranger_Walking_002.png" id="180_axa7r"]
+[ext_resource type="Texture2D" uid="uid://cy6cshcxnmaj6" path="res://Sprites/Walking/0_Forest_Ranger_Walking_003.png" id="181_st4wu"]
+[ext_resource type="Texture2D" uid="uid://623ef01lr8hd" path="res://Sprites/Walking/0_Forest_Ranger_Walking_004.png" id="182_qehsv"]
+[ext_resource type="Texture2D" uid="uid://capygb08l0ke3" path="res://Sprites/Walking/0_Forest_Ranger_Walking_005.png" id="183_x66db"]
+[ext_resource type="Texture2D" uid="uid://dkemk3dvxuw2r" path="res://Sprites/Walking/0_Forest_Ranger_Walking_006.png" id="184_an0g7"]
+[ext_resource type="Texture2D" uid="uid://dc0ecvrby0y1h" path="res://Sprites/Walking/0_Forest_Ranger_Walking_007.png" id="185_1uw8m"]
+[ext_resource type="Texture2D" uid="uid://dhhp3wuwsscjy" path="res://Sprites/Walking/0_Forest_Ranger_Walking_008.png" id="186_accou"]
+[ext_resource type="Texture2D" uid="uid://bsihn4ixj7aav" path="res://Sprites/Walking/0_Forest_Ranger_Walking_009.png" id="187_8m62f"]
+[ext_resource type="Texture2D" uid="uid://dk835q7c6pfcw" path="res://Sprites/Walking/0_Forest_Ranger_Walking_010.png" id="188_7gtxk"]
+[ext_resource type="Texture2D" uid="uid://bylo4llsx2c8k" path="res://Sprites/Walking/0_Forest_Ranger_Walking_011.png" id="189_npewh"]
+[ext_resource type="Texture2D" uid="uid://c05xxb5on1b61" path="res://Sprites/Walking/0_Forest_Ranger_Walking_012.png" id="190_s3c45"]
+[ext_resource type="Texture2D" uid="uid://xrmfgtu3ohbr" path="res://Sprites/Walking/0_Forest_Ranger_Walking_013.png" id="191_fbgdl"]
+[ext_resource type="Texture2D" uid="uid://bmqe5b6h34w37" path="res://Sprites/Walking/0_Forest_Ranger_Walking_014.png" id="192_6redk"]
+[ext_resource type="Texture2D" uid="uid://2utcjbmym0j2" path="res://Sprites/Walking/0_Forest_Ranger_Walking_015.png" id="193_w5hri"]
+[ext_resource type="Texture2D" uid="uid://dxq664rkb4ybi" path="res://Sprites/Walking/0_Forest_Ranger_Walking_016.png" id="194_8kpgv"]
+[ext_resource type="Texture2D" uid="uid://ospu3ihvdpcj" path="res://Sprites/Walking/0_Forest_Ranger_Walking_017.png" id="195_n3uor"]
+[ext_resource type="Texture2D" uid="uid://cm18pnfohnrju" path="res://Sprites/Walking/0_Forest_Ranger_Walking_018.png" id="196_fw6t7"]
+[ext_resource type="Texture2D" uid="uid://che5dngkd8oq5" path="res://Sprites/Walking/0_Forest_Ranger_Walking_019.png" id="197_b047i"]
+[ext_resource type="Texture2D" uid="uid://bdka612rcp1pq" path="res://Sprites/Walking/0_Forest_Ranger_Walking_020.png" id="198_vdcch"]
+[ext_resource type="Texture2D" uid="uid://cpwokx600v3of" path="res://Sprites/Walking/0_Forest_Ranger_Walking_021.png" id="199_u6o5c"]
+[ext_resource type="Texture2D" uid="uid://dyhdsmdo70jpn" path="res://Sprites/Walking/0_Forest_Ranger_Walking_022.png" id="200_dptgn"]
+[ext_resource type="Texture2D" uid="uid://x46iadxoc1dq" path="res://Sprites/Walking/0_Forest_Ranger_Walking_023.png" id="201_xywpq"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_m3ln2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ql83w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_67vu1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ovy7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2u61r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_0vqpc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_7cygv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_nrb0w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_b38ya")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_u0126")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ka783")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_6p8qx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_vy068")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ev3se")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_fngbv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_83ob2")
+}],
+"loop": true,
+"name": &"daying",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_3bbqr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_0bosd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_3fr37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_juout")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_5jsq2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_eh1ro")
+}],
+"loop": true,
+"name": &"falling_down",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_7j8xy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_01350")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_co1of")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_8xach")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_02p0u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_4gjxf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_gemkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_aaqsl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_w012x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_51l0m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_sto13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_70et8")
+}],
+"loop": true,
+"name": &"hurt",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("34_2iadu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_gtb1m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_mx2g0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_ig62y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_2pu27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_qcats")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_ii4qa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_rp5yt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_wdifv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_hf5kc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_g4a8r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_mbaux")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_yawue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_ah32b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_em1sd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_gacsl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_umfas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_uhbac")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 19.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("52_3tkoq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_u2o1e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_jgo6u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_ouick")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_77slx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_bh4h2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_7s3aq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_cob21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_6ju5e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_es4fk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_771x6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_021nx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_ljtdq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_8k7yd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_p5pc1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_tfk0h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_c1vm7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_127mt")
+}],
+"loop": true,
+"name": &"idle_blinking",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("70_llror")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_annp1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_dfds5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_hlx66")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_hlvbb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_v03c6")
+}],
+"loop": true,
+"name": &"jump_loop",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("76_86tey")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_nyyxs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_u8wgo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_eafj2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_mhd8t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_k35bf")
+}],
+"loop": true,
+"name": &"jump_start",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("82_buhct")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_r0x6r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_coeu0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_n5vk6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_pi7v6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_uviwh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_qcrl8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_ccy2s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90_ct0ep")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_070ol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_kxcpq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_tnk32")
+}],
+"loop": true,
+"name": &"kicking",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("94_tlu88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_py58m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_e61hk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_gci1u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_q1kfb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_1ittt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_xl8ig")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_fjuw6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102_yiii2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_i6geh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_dxer5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_6ie07")
+}],
+"loop": true,
+"name": &"run_shooting",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("106_pugim")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_pm4gx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_8ej26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_h7xyr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110_8f57g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_7620e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_wa725")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113_w365x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_toe0w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115_pgtsl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116_txxaw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117_djkus")
+}],
+"loop": true,
+"name": &"run_throwing",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("118_7hnsb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("119_wutin")
+}, {
+"duration": 1.0,
+"texture": ExtResource("120_nggbq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("121_wswd7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122_khhdq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_1tp0f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124_6adyj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("125_ul7rf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("126_kbsap")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127_v3xwt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128_gowfk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("129_btidk")
+}],
+"loop": true,
+"name": &"running",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("130_ttum8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("131_p5338")
+}, {
+"duration": 1.0,
+"texture": ExtResource("132_8t84i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("133_yfa6w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("134_60rmq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("135_uw4oo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("136_53h0i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("137_dl1ag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("138_idqpn")
+}],
+"loop": true,
+"name": &"shooting",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("139_6ln53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("140_h0so3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("141_t31q2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("142_2aqo1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("143_gs621")
+}, {
+"duration": 1.0,
+"texture": ExtResource("144_yckdb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("145_n1cmf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("146_6vwri")
+}, {
+"duration": 1.0,
+"texture": ExtResource("147_f4tuw")
+}],
+"loop": true,
+"name": &"shot_in_the_air",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("148_kqw8y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("149_iby85")
+}, {
+"duration": 1.0,
+"texture": ExtResource("150_x308y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("151_8w7y4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("152_hxat7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("153_4ju6n")
+}],
+"loop": true,
+"name": &"sliding",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("154_ovovy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("155_gkvp4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("156_76sso")
+}, {
+"duration": 1.0,
+"texture": ExtResource("157_haccd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("158_nu2a8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("159_wjou5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("160_fvodn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("161_mme1t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("162_17e4k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("163_irc8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("164_2y1bo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("165_jse4l")
+}],
+"loop": true,
+"name": &"throwing",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("166_xd33d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("167_u6n6w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("168_ojbfu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("169_mngn4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("170_dgvhy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("171_lmuju")
+}, {
+"duration": 1.0,
+"texture": ExtResource("172_q4iis")
+}, {
+"duration": 1.0,
+"texture": ExtResource("173_lhlv7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("174_go5ee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("175_ho7rt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("176_tv6g7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("177_bbpon")
+}],
+"loop": true,
+"name": &"throwing_in_the_air",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("178_d1e6b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("179_jukeq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("180_axa7r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("181_st4wu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("182_qehsv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("183_x66db")
+}, {
+"duration": 1.0,
+"texture": ExtResource("184_an0g7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("185_1uw8m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("186_accou")
+}, {
+"duration": 1.0,
+"texture": ExtResource("187_8m62f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("188_7gtxk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("189_npewh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("190_s3c45")
+}, {
+"duration": 1.0,
+"texture": ExtResource("191_fbgdl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("192_6redk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("193_w5hri")
+}, {
+"duration": 1.0,
+"texture": ExtResource("194_8kpgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("195_n3uor")
+}, {
+"duration": 1.0,
+"texture": ExtResource("196_fw6t7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("197_b047i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("198_vdcch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("199_u6o5c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("200_dptgn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("201_xywpq")
+}],
+"loop": true,
+"name": &"walking",
+"speed": 15.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_edjgo"]
+radius = 21.0
+
+[node name="Playground" type="Node2D"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+script = ExtResource("1_67vu1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D"]
+position = Vector2(1.2458496, -0.7541542)
+scale = Vector2(0.060546324, 0.060546324)
+sprite_frames = SubResource("SpriteFrames_m3ln2")
+animation = &"jump_loop"
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+position = Vector2(-0.754097, -1.7541466)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("CircleShape2D_edjgo")
+metadata/_edit_group_ = true
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D"]
+position = Vector2(-0.75411224, -0.75413895)
+scale = Vector2(0.9999998, 0.9999998)
+zoom = Vector2(3.355, 3.355)
+position_smoothing_enabled = true
+metadata/_edit_group_ = true
